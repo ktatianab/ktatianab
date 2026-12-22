@@ -120,7 +120,11 @@
 <h2> ✧ Currently Vibing To ✧ </h2>
 <p>🎧 A little soundtrack while I code:</p>
 
-<a href="[https://github.com/kittinan/spotify-github-profile](https://github.com/kittinan/spotify-github-profile)"><img src="[https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&cover_image=true&theme=karaoke&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false](https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&cover_image=true&theme=karaoke&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)" alt="spotify-github-profile" /></a>
+<p>
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━
 
