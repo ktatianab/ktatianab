@@ -121,7 +121,7 @@
 <p>🎧 A little soundtrack while I code:</p>
 
 <p>
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false"/>
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qm8dacd9wj8nas6818edxoyik&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false"/>
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━
